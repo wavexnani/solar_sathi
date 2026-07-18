@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "description": "State-wise residential electricity tariffs (INR per kWh)",
+    "last_updated": "2024-01-15",
+    "note": "Tariffs are approximate; verify with your state DISCOM for exact rates",
+    "source": "State Electricity Distribution Companies"
+  },
+  "tariffs": {
+    "Andhra Pradesh": {
+      "state_code": "AP",
+      "residential_tariff_per_kwh": 6.43,
+      "discom": "APSPDCL / APNPDCL"
+    },
+    "Arunachal Pradesh": {
+      "state_code": "AR",
+      "residential_tariff_per_kwh": 5.50,
+      "discom": "ARUNACHAL PRADESH STATE ELECTRICITY REGULATORY COMMISSION"
+    },
+    "Assam": {
+      "state_code": "AS",
+      "residential_tariff_per_kwh": 5.85,
+      "discom": "Assam Power Distribution Company Limited"
+    },
+    "Bihar": {
+      "state_code": "BR",
+      "residential_tariff_per_kwh": 5.20,
+      "discom": "SOUTH BIHAR ELECTRICITY DISTRIBUTION COMPANY"
+    },
+    "Chhattisgarh": {
+      "state_code": "CG",
+      "residential_tariff_per_kwh": 5.50,
+      "discom": "CHHATTISGARH STATE POWER DISTRIBUTION COMPANY"
+    },
+    "Goa": {
+      "state_code": "GA",
+      "residential_tariff_per_kwh": 7.20,
+      "discom": "Goa Electricity Regulatory Commission"
+    },
+    "Gujarat": {
+      "state_code": "GJ",
+      "residential_tariff_per_kwh": 6.50,
+      "discom": "Gujarat Electricity Regulatory Commission"
+    },
+    "Haryana": {
+      "state_code": "HR",
+      "residential_tariff_per_kwh": 6.80,
+      "discom": "Haryana Electricity Regulatory Commission"
+    },
+    "Himachal Pradesh": {
+      "state_code": "HP",
+      "residential_tariff_per_kwh": 6.20,
+      "discom": "Himachal Pradesh State Electricity Board"
+    },
+    "Jharkhand": {
+      "state_code": "JH",
+      "residential_tariff_per_kwh": 5.75,
+      "discom": "JHARKHAND BIJLI VITRAN NIGAM LIMITED"
+    },
+    "Karnataka": {
+      "state_code": "KA",
+      "residential_tariff_per_kwh": 6.80,
+      "discom": "Bangalore Electricity Supply Company / HESCOM / MESCOM"
+    },
+    "Kerala": {
+      "state_code": "KL",
+      "residential_tariff_per_kwh": 7.50,
+      "discom": "Kerala Electricity Board"
+    },
+    "Madhya Pradesh": {
+      "state_code": "MP",
+      "residential_tariff_per_kwh": 5.95,
+      "discom": "Madhya Pradesh Poorv Kshetra Vidyut Vitran Company"
+    },
+    "Maharashtra": {
+      "state_code": "MH",
+      "residential_tariff_per_kwh": 7.20,
+      "discom": "Maharashtra State Electricity Distribution Company"
+    },
+    "Manipur": {
+      "state_code": "MN",
+      "residential_tariff_per_kwh": 5.40,
+      "discom": "Manipur State Electricity Regulatory Commission"
+    },
+    "Meghalaya": {
+      "state_code": "ML",
+      "residential_tariff_per_kwh": 5.80,
+      "discom": "Meghalaya State Electricity Regulatory Commission"
+    },
+    "Mizoram": {
+      "state_code": "MZ",
+      "residential_tariff_per_kwh": 6.00,
+      "discom": "Mizoram State Electricity Regulatory Commission"
+    },
+    "Nagaland": {
+      "state_code": "NL",
+      "residential_tariff_per_kwh": 5.70,
+      "discom": "Nagaland State Electricity Regulatory Commission"
+    },
+    "Odisha": {
+      "state_code": "OD",
+      "residential_tariff_per_kwh": 5.40,
+      "discom": "Odisha Electricity Regulatory Commission"
+    },
+    "Punjab": {
+      "state_code": "PB",
+      "residential_tariff_per_kwh": 6.50,
+      "discom": "Punjab State Electricity Regulatory Commission"
+    },
+    "Rajasthan": {
+      "state_code": "RJ",
+      "residential_tariff_per_kwh": 6.30,
+      "discom": "Rajasthan Electricity Regulatory Commission"
+    },
+    "Sikkim": {
+      "state_code": "SK",
+      "residential_tariff_per_kwh": 5.50,
+      "discom": "Sikkim State Electricity Regulatory Commission"
+    },
+    "Tamil Nadu": {
+      "state_code": "TN",
+      "residential_tariff_per_kwh": 6.50,
+      "discom": "Tamil Nadu Electricity Board"
+    },
+    "Telangana": {
+      "state_code": "TG",
+      "residential_tariff_per_kwh": 5.80,
+      "discom": "Telangana State Southern Power Distribution Company"
+    },
+    "Tripura": {
+      "state_code": "TR",
+      "residential_tariff_per_kwh": 5.40,
+      "discom": "Tripura State Electricity Regulatory Commission"
+    },
+    "Uttar Pradesh": {
+      "state_code": "UP",
+      "residential_tariff_per_kwh": 6.00,
+      "discom": "Uttar Pradesh Electricity Regulatory Commission"
+    },
+    "Uttarakhand": {
+      "state_code": "UT",
+      "residential_tariff_per_kwh": 6.40,
+      "discom": "Uttarakhand Electricity Regulatory Commission"
+    },
+    "West Bengal": {
+      "state_code": "WB",
+      "residential_tariff_per_kwh": 6.20,
+      "discom": "West Bengal State Electricity Regulatory Commission"
+    }
+  }
+}

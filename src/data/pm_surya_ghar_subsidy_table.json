@@ -1,0 +1,51 @@
+{
+  "scheme": "PM Surya Ghar Muft Bijli Yojana",
+  "eligibility": {
+    "system_type": "Grid-connected rooftop solar",
+    "capacity_range_kw": [1, 3],
+    "residential_only": true,
+    "description": "Residential grid-connected systems, 1-3 kW"
+  },
+  "subsidy_tiers": [
+    {
+      "tier": 1,
+      "description": "First 2 kW",
+      "capacity_kw_min": 0,
+      "capacity_kw_max": 2,
+      "subsidy_per_kw_inr": 30000,
+      "tier_total_subsidy_inr": 60000,
+      "note": "₹30,000 per kW for first 2 kW"
+    },
+    {
+      "tier": 2,
+      "description": "3rd kW onwards",
+      "capacity_kw_min": 2,
+      "capacity_kw_max": 3,
+      "subsidy_per_kw_inr": 18000,
+      "tier_total_subsidy_inr": 18000,
+      "note": "₹18,000 per kW for capacity beyond 2 kW (up to 3 kW)"
+    }
+  ],
+  "maximum_subsidy_cap_inr": 78000,
+  "calculation_example": {
+    "system_capacity_kw": 3,
+    "breakdown": [
+      {
+        "tier": 1,
+        "capacity_kw": 2,
+        "rate_per_kw": 30000,
+        "subsidy_inr": 60000
+      },
+      {
+        "tier": 2,
+        "capacity_kw": 1,
+        "rate_per_kw": 18000,
+        "subsidy_inr": 18000
+      }
+    ],
+    "total_subsidy_inr": 78000,
+    "note": "Total equals cap of ₹78,000"
+  },
+  "last_updated": "2024-01-15",
+  "source": "https://pmsuryaghar.gov.in"
+}
